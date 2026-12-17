@@ -20,13 +20,19 @@
 
 ## 🛠️ What I bring
 
+<div align="center">
+
 | 🎨 Frontend | ⚙️ Backend | 🤖 AI Agents |
 |---|---|---|
 | Interfaces with React and TypeScript | Web APIs with C# and .NET | Agentic coding with Claude |
 | REST API integration | SQL Server databases | Agentic coding with Codex |
 | HTML and CSS | CI/CD with GitHub Actions and IIS deployments | AI as part of the daily workflow |
 
+</div>
+
 ## 💼 Projects
+
+<div align="center">
 
 | Project | Area |
 |---|---|
@@ -36,6 +42,8 @@
 | **IS - Page** | 🎨 Frontend · ⚙️ Backend |
 | **CER - App Balanzas** | 🎨 Frontend · ⚙️ Backend |
 | **IS - Salud** | 🎨 Frontend · ⚙️ Backend |
+
+</div>
 
 ## 🚀 Languages and Tools
 

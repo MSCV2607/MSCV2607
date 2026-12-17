@@ -26,10 +26,16 @@
 | REST API integration | SQL Server databases | Agentic coding with Codex |
 | HTML and CSS | CI/CD with GitHub Actions and IIS deployments | AI as part of the daily workflow |
 
-## 🤝 Contributions
+## 💼 Projects
 
-- 🖥️ **Frontend:** [art-front-gestionintegral](https://github.com/IntersistemasRcia/art-front-gestionintegral) (TypeScript) · [uatre-front](https://github.com/IntersistemasRcia/uatre-front) (JavaScript)
-- 🔧 **Backend:** REST APIs, database work and deployment automation for enterprise applications.
+| Project | Area |
+|---|---|
+| **ART - Gestión Integral** | 🎨 Frontend |
+| **ISG - Shop** | 🎨 Frontend · ⚙️ Backend |
+| **ISG - Go** | 🎨 Frontend · ⚙️ Backend |
+| **IS - Page** | 🎨 Frontend · ⚙️ Backend |
+| **CER - App Balanzas** | 🎨 Frontend · ⚙️ Backend |
+| **IS - Salud** | 🎨 Frontend · ⚙️ Backend |
 
 ## 🚀 Languages and Tools
 
@@ -49,7 +55,6 @@
 
 <p align="center">
   <img height="180" src="https://github-stats-extended.vercel.app/api?username=MSCV2607&show_icons=true&theme=radical&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" alt="Mauro's GitHub stats" />
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MSCV2607&layout=compact&theme=radical&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" alt="Most used languages" />
 </p>
 
 <p align="center">
